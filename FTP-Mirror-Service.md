@@ -16,4 +16,12 @@ $ packman mirror -init <config file>
 
 ![](https://gist.githubusercontent.com/dongli/9634592/raw/82775a857146609911e9ee29732f60074f66b346/mirror_init.png)
 
-The second step is to start FTP server. In this step you need **root** privilege!
+The second step is to start FTP server. In this step you need **root** privilege! Sorry about that, but this is necessary. Run the following command line:
+
+```
+$ packman mirror -start <config file>
+```
+
+This step may last for some moment, so be patient. The following snapshot shows how to check the status of the FTP mirror service and start the service.
+
+![](https://gist.githubusercontent.com/dongli/9634592/raw/be36cc86ad9788f577cc71aeee2f77557cb71078/mirror_start_and_status.png)
