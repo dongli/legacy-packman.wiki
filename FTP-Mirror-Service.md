@@ -9,7 +9,7 @@ So `packman` is equipped a `FTP mirror service`, which will eliminate all the ab
 
 The following diagram shows the whole picture about FTP mirroring:
 
-<img src="https://gist.githubusercontent.com/dongli/9634592/raw/ce3e3e4d31e5d9e039bf867ac5d80ff9c0710978/packman_ftp_mirror_diagram.png" width="60%" align="center">
+<img src="https://gist.githubusercontent.com/dongli/9634592/raw/ce3e3e4d31e5d9e039bf867ac5d80ff9c0710978/packman_ftp_mirror_diagram.png" width="80%" align="center">
 
 # Usage
 Currently there are three steps for controlling the FTP mirror. First we need to setup the mirror by downloading all the packages defined in `packman` and installing a FTP server package (`proftpd`). The command line is as below:
