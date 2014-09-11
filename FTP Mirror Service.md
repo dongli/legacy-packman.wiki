@@ -37,7 +37,7 @@ At this point, the `proftpd` FTP server is up and ready to serve the package ret
 use_ftp_mirror = "ftp://<FTP mirror server address>"
 ```
 
-You need to replace `<FTP mirror server address>` to the real one. Then all other operations are the same as before.
+**You need to replace `<FTP mirror server address>` with the real one.** Then all other operations are the same as before.
 
 The third step is to stop the FTP server when it is needed. You also just need to type one command line:
 
