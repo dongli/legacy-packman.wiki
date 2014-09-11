@@ -9,6 +9,11 @@ So `packman` is equipped a `FTP mirror service`, which will eliminate all the ab
 
 # Usage
 Currently there are three steps for controlling the FTP mirror. First we need to setup the mirror by downloading all the packages defined in `packman` and installing a FTP server package (`proftpd`). The command line is as below (a `<config file>` is also needed to provide `package_root`)
+
 ```
 $ packman mirror -init <config file>
 ```
+
+![](https://gist.githubusercontent.com/dongli/9634592/raw/82775a857146609911e9ee29732f60074f66b346/mirror_init.png)
+
+The second step is to start FTP server. In this step you need **root** privilege!
