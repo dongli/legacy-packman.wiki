@@ -76,3 +76,32 @@ After select which packages to install in `<config file>` and what compiler sets
 ```
 $ packman install <config file>
 ```
+
+# Switch Packages
+
+Since you can compile the packages with different packages, `packman` organises the different version as the following example:
+
+```
+<install root>/netcdf_c/4.3.2/0
+<install root>/netcdf_c/4.3.2/1
+```
+
+Within each directory, there is a `bashrc` file as
+
+```
+# 6e1bacab02e5220954fe0328d710ebb71c071d19
+export NETCDF_C_ROOT=<install root>/netcdf_c/4.3.2/1
+export PATH=$NETCDF_C_ROOT/bin:$PATH
+export MANPATH="$NETCDF_C_ROOT/share/man:$MANPATH"
+export NETCDF_C_INCLUDE="-I$NETCDF_C_ROOT/include"
+export NETCDF_C_LIBRARY="-L$NETCDF_C_ROOT/lib"
+export LD_LIBRARY_PATH=$NETCDF_C_ROOT/lib:$LD_LIBRARY_PATH
+export NETCDF_C_RPATH="-Wl,-rpath,$NETCDF_C_ROOT/lib"
+export PKG_CONFIG_PATH=$NETCDF_C_ROOT/lib/pkgconfig:$PKG_CONFIG_PATH
+```
+
+You can set `active_compiler_set` in `<config file>` to choose which compiler set is active, and generate a overall `bashrc` file in `<install root>` directory by:
+
+```
+packman switch <config file>
+```
