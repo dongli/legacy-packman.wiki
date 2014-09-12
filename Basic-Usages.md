@@ -51,4 +51,18 @@ Most of the items above should explain themselves. The `compiler_set_1` is for d
 
 # Collect Packages
 
-Different from other package managers, `packman` must works in poor network connection situations. For example, many servers are isolated from the outer internet, `yum` (in RedHat Linux distribution branch) or `apt-get` (in Debian branch) refuse to provide service. So users can use `packman` to collect the needed packages in a computer which can access internet, and then upload `packman` and the packages to the server for offline installation. A FTP mirror service will be provided by `packman` to better solve this situation, see details in [[here|FTP-Mirror-Service]].
+Different from other package managers, `packman` must works in poor network connection situations. For example, many servers are isolated from the outer internet, `yum` (in RedHat Linux distribution branch) or `apt-get` (in Debian branch) refuse to provide service. So users can use `packman` to collect the needed packages in a computer which can access internet, and then upload `packman` and the packages to the server for offline installation.
+
+When the needed packages are selected in the configuration file (say `<config file>`), you can collected them by:
+
+```
+$ packman collect <config file>
+```
+
+or you can collected all the defined packages:
+
+```
+$ packman collect -all <config file>
+```
+
+A FTP mirror service will be provided by `packman` to skip the uploading of packages, see details in [[here|FTP-Mirror-Service]].
