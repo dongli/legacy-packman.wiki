@@ -21,3 +21,11 @@ Since `packman` will evolve regularly (more and more packages will be available)
 ```
 $ packman update
 ```
+
+# Configuration File
+
+To accommodate the situation that many users use one account in the server, `packman` can not assume a fixed location to install packages and fixed configuration such as what compiler to use. So users must maintain a configuration file.
+
+# Collect Packages
+
+Different from other package managers, `packman` must works in poor network connection situations. For example, many servers are isolated from the outer internet, `yum` (in RedHat Linux distribution branch) or `apt-get` (in Debian branch) refuse to provide service. So `packman` can collect the needed packages in a computer which can access internet
