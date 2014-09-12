@@ -105,3 +105,5 @@ You can set `active_compiler_set` in `<config file>` to choose which compiler se
 ```
 packman switch <config file>
 ```
+
+At last, you need to source that `bashrc` manually or in your `~/.bashrc`.
