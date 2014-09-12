@@ -66,3 +66,13 @@ $ packman collect -all <config file>
 ```
 
 A FTP mirror service will be provided by `packman` to skip the uploading of packages, see details in [[here|FTP-Mirror-Service]].
+
+# Install Packages
+
+Install package is a error prone and tedious job, so several great package managers come upon the stage. The one that `packman` imitates is [Homebrew](http://brew.sh), but `packman` does not copycat `homebrew`. The goal of `packman` is to support the installation of packages on most popular Linux distributions (e.g. Fedora, CentOS, RedHat Enterprise and Ubuntu) and also Mac OS X.
+
+After select which packages to install in `<config file>` and what compiler sets to use when compiling each package, you can install those packages by single one command:
+
+```
+$ packman install <config file>
+```
