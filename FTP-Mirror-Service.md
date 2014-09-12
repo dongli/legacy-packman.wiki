@@ -3,7 +3,8 @@ Most big computational servers are isolated from internet for the security consi
 
 * The packages can not be downloaded from internet directly;
 * The packages may have complicated dependency relationship;
-* The admin may not be willing to install the packages.
+* The admin may not be willing to install the packages;
+* The URLs of some packages are not accessible due to network problems.
 
 So `packman` is equipped a `FTP mirror service`, which will eliminate all the above difficulties. A computer, which can access internet and be also accessible by other big servers, can be used as a local `packman` FTP mirror. It plays a replay station role so that other servers can download packages from it. Another advantage of this service is the increasing of downloading speed in local network.
 
