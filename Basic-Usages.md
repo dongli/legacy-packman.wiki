@@ -24,8 +24,31 @@ $ packman update
 
 # Configuration File
 
-To accommodate the situation that many users use one account in the server, `packman` can not assume a fixed location to install packages and fixed configuration such as what compiler to use. So users must maintain a configuration file.
+To accommodate the situation that many users use one account in the server, `packman` can not assume a fixed location to install packages and fixed configuration such as what compiler to use. So users must maintain a configuration file for themselves. The following is a template:
+
+```
+package_root = "/opt/packman/packages" # Where should PACKMAN collect packages to?
+install_root = "/opt/packman"          # Where should PACKMAN install packages to?
+active_compiler_set = 1                # Choose a compiler set you want to use.
+compiler_set_0 = {                     # Specify a compiler set by listing the compilers
+  "c" => "gcc",                        #   for different languages.
+  "c++" => "g++",
+  "fortran" => "ifort"
+}
+compiler_set_1 = {                     # Specify a compiler set that is installed by PACKMAN.
+  "installed_by_packman" => "gcc"
+}
+package_gcc = {                        # Specify a package.
+  "compiler_set" => 0
+}
+package_netcdf_fortran = {             # Specify another package.
+  "compiler_set" => [0,1]
+}
+```
+
+Most of the items above should explain themselves. The `compiler_set_1` is for declaring that `packman` can use the `gcc` compilers that will be installed. `package_netcdf_fortran` will be compiled by using the first compiler set and the newly installed `gcc` compiler set.
+
 
 # Collect Packages
 
-Different from other package managers, `packman` must works in poor network connection situations. For example, many servers are isolated from the outer internet, `yum` (in RedHat Linux distribution branch) or `apt-get` (in Debian branch) refuse to provide service. So `packman` can collect the needed packages in a computer which can access internet
+Different from other package managers, `packman` must works in poor network connection situations. For example, many servers are isolated from the outer internet, `yum` (in RedHat Linux distribution branch) or `apt-get` (in Debian branch) refuse to provide service. So users can use `packman` to collect the needed packages in a computer which can access internet, and then upload `packman` and the packages to the server for offline installation. 
