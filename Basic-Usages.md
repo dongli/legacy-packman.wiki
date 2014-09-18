@@ -24,7 +24,7 @@ $ packman update
 
 # Configuration File
 
-To accommodate the situation that many users use one account in the server, `packman` can not assume a fixed location to install packages and fixed configuration such as what compiler to use. So users must maintain a configuration file for themselves. The following is a template:
+To accommodate the situation that many users use one account in the server, `packman` can not assume a fixed location to install packages and fixed configuration such as what compiler to use. So users must maintain a configuration file for themselves. **If the configuration file is located in `<path of packman>/packman.conifg`, then `<config file>` in the following command invoking can be omitted.** The following is a template:
 
 ```
 package_root = "/opt/packman/packages" # Where should PACKMAN collect packages to?
@@ -53,7 +53,7 @@ Most of the items above should explain themselves. The `compiler_set_1` is for d
 
 Different from other package managers, `packman` must works in poor network connection situations. For example, many servers are isolated from the outer internet, `yum` (in RedHat Linux distribution branch) or `apt-get` (in Debian branch) refuse to provide service. So users can use `packman` to collect the needed packages in a computer which can access internet, and then upload `packman` and the packages to the server for offline installation.
 
-When the needed packages are selected in the configuration file (say `<config file>`), you can collected them by:
+When the needed packages are selected in the configuration file (say `<config file>`, it can be omitted when `<config file>` is `<path of packman>/packman.config`), you can collected them by:
 
 ```
 $ packman collect <config file>
@@ -76,6 +76,8 @@ After select which packages to install in `<config file>` and what compiler sets
 ```
 $ packman install <config file>
 ```
+
+`<config file>` can be omitted when it is `<path of packman>/packman.config`.
 
 # Switch Packages
 
