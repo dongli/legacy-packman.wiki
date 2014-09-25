@@ -3,11 +3,12 @@
 ## Short term
 * [**DONE**] Provide binary installation when upstream has, such as `ncl` which is very difficult to build;
 * [**DONE**] Manage multiple version of a package so that users can choose what they want;
-* [**WORK**] Support MPI building of packages;
-* Support PGI compilers;
+* [**DONE**] Add `remove` subcommand to uninstall packages, and also provide `-purge` option to uninstall the unneeded dependency packages;
+* [*DONE*] Support MPI building of packages;
+* Handle conflict packages such as `mpich` and `openmpi`;
 
 ## Mid term
-* Add `remove` subcommand to uninstall packages, and also provide `-purge` option to uninstall the unneeded dependency packages;
+* Support PGI compilers;
 
 ## Long term
 * Make the installed packages be able to reallocate;
