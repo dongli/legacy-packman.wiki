@@ -45,11 +45,16 @@ package_gcc = {                        # Specify a package.
   "compiler_set" => 0
 }
 package_netcdf_fortran = {             # Specify another package.
-  "compiler_set" => [0,1]
+  "compiler_set" => [0,1],
+  "use_mpi" => "mpich"
+}
+package_ncl = {
+  "use_binary" => true,
+  "version" => "6.2.1"
 }
 ```
 
-Most of the items above should explain themselves. The `compiler_set_1` is for declaring that `packman` can use the `gcc` compilers that will be installed. `package_netcdf_fortran` will be compiled by using the first compiler set and the newly installed `gcc` compiler set.
+Most of the items above should explain themselves. The `compiler_set_1` is for declaring that `packman` can use the `gcc` compilers that will be installed. `package_netcdf_fortran` will be compiled by using the first compiler set and the newly installed `gcc` compiler set, the parallel option is also turned on by using `mpich`. `package_ncl` section tells `packman` to install a binary version of ncl and the version is `6.2.1`.
 
 
 # Collect Packages
