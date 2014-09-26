@@ -29,7 +29,10 @@ To accommodate the situation that many users use one account in the server, `pac
 ```
 package_root = "/opt/packman/packages" # Where should PACKMAN collect packages to?
 install_root = "/opt/packman"          # Where should PACKMAN install packages to?
-active_compiler_set = 1                # Choose a compiler set you want to use.
+defaults = {
+  "compiler_set" => 1,                 # Default compiler set.
+  "mpi" => "openmpi"                   # Default MPI library implementation.
+}
 compiler_set_0 = {                     # Specify a compiler set by listing the compilers
   "c" => "gcc",                        #   for different languages.
   "c++" => "g++",
