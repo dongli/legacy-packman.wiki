@@ -59,6 +59,8 @@ Most of the items above should explain themselves. The `compiler_set_1` is for d
 
 # Collect Packages
 
+**Note**: Now you could use `install` subcommand directly. If the package is not downloaded, `packman` will get it from internet if connection is ok, otherwise `packman` will try to use available FTP mirror.
+
 Different from other package managers, `packman` must works in poor network connection situations. For example, many servers are isolated from the outer internet, `yum` (in RedHat Linux distribution branch) or `apt-get` (in Debian branch) refuse to provide service. So users can use `packman` to collect the needed packages in a computer which can access internet, and then upload `packman` and the packages to the server for offline installation.
 
 When the needed packages are selected in the configuration file (say `<config file>`, it can be omitted when `<config file>` is `<path of packman>/packman.config`), you can collected them by:
@@ -73,7 +75,7 @@ or you can collected all the defined packages:
 $ packman collect -all <config file>
 ```
 
-A FTP mirror service will be provided by `packman` to skip the uploading of packages, see details in [[here|FTP-Mirror-Service]].
+A FTP mirror service is provided by `packman` to skip the uploading of packages, see details in [[here|FTP-Mirror-Service]].
 
 # Install Packages
 
