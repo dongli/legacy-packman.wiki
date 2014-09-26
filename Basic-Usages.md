@@ -79,15 +79,23 @@ A FTP mirror service is provided by `packman` to skip the uploading of packages,
 
 # Install Packages
 
-Install package is a error prone and tedious job, so several great package managers come upon the stage. The one that `packman` imitates is [Homebrew](http://brew.sh), but `packman` does not copycat `homebrew`. The goal of `packman` is to support the installation of packages on most popular Linux distributions (e.g. Fedora, CentOS, RedHat Enterprise and Ubuntu) and also Mac OS X.
+Install package is an error prone and tedious job, so several great package managers come upon the stage. The one that `packman` imitates is [Homebrew](http://brew.sh), but `packman` does not copycat `homebrew`. The goal of `packman` is to support the installation of packages on most popular Linux distributions (e.g. Fedora, CentOS, RedHat Enterprise and Ubuntu) and also Mac OS X.
 
 After select which packages to install in `<config file>` and what compiler sets to use when compiling each package, you can install those packages by single one command:
 
 ```
-$ packman install <config file>
+$ packman install [<config file>]
 ```
 
-`<config file>` can be omitted when it is `<path of packman>/packman.config`.
+`<config file>` can be omitted when it is `<path of packman>/packman.config` (the default one).
+
+You can also specify which packages to install in the command line:
+
+```
+$ packman install [-ask] mpich netcdf_fortran
+```
+
+`packman` will read the default `<config file>` and install the specified packages. When `-ask` option is given, `packman` will ask user for option choice.
 
 # Switch Packages
 
@@ -119,3 +127,5 @@ packman switch <config file>
 ```
 
 At last, you need to source that `bashrc` manually or in your `~/.bashrc`.
+
+# Remove packages
