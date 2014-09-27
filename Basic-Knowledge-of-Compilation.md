@@ -41,3 +41,5 @@ $ ldd libhdf5_fortran.so
 ```
 
 as you can see, `libhdf5.so.8`, `libsz.so.2`, `libz.so.1`, etc. are all the needed ones as expected.
+
+# Create and apply patch
