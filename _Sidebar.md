@@ -1,2 +1,2 @@
 # Documentation
-## [[Usage|Basic-Usage]]
+* [[Usage|Basic-Usages]]
