@@ -5,7 +5,8 @@
 * [**DONE**] Manage multiple version of a package so that users can choose what they want;
 * [**DONE**] Add `remove` subcommand to uninstall packages;
 * [**DONE**] Support MPI building of packages;
-* [**HALF**] Handle conflict packages such as `mpich` and `openmpi`;
+* [**DONE**] Handle conflict packages such as `mpich` and `openmpi`;
+* Make packages (e.g. `Netcdf_fortran`) built by different `mpi` coexist;
 
 ## Mid term
 * Support PGI compilers;
