@@ -122,7 +122,7 @@ export NETCDF_C_RPATH="<install root>/netcdf_c/4.3.2/1/lib"
 export PKG_CONFIG_PATH="${NETCDF_C_ROOT}/lib/pkgconfig:${PKG_CONFIG_PATH}"
 ```
 
-You can set `active_compiler_set` in `<config file>` to choose which compiler set is active, and generate a overall `bashrc` file in `<install root>` directory by:
+You can set `compiler_set` in `defaults` section of `<config file>` to choose which compiler set is active, and generate a overall `bashrc` file in `<install root>` directory by:
 
 ```
 packman switch <config file>
