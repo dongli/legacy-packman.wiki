@@ -5,10 +5,11 @@
 * [**DONE**] Manage multiple version of a package so that users can choose what they want;
 * [**DONE**] Add `remove` subcommand to uninstall packages;
 * [**DONE**] Support MPI building of packages;
-* Handle conflict packages such as `mpich` and `openmpi`;
+* [**HALF**] Handle conflict packages such as `mpich` and `openmpi`;
 
 ## Mid term
 * Support PGI compilers;
+* Support the update without the use of `git`;
 * Provide `-purge` option to uninstall the unneeded dependency packages;
 
 ## Long term
