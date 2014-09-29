@@ -2,11 +2,21 @@
 
 ## Installation
 
+### Use GIT
+
 `packman` is version controlled by `git` and resides in GitHub. It is highly recommended to get `packman` by the following command:
 
 ```
 $ git clone https://github.com/dongli/packman
 ```
+
+### Use tarball
+
+In some cases, `git` is not available, you can download the release tarball from [here](https://github.com/dongli/packman/releases). After downloading, just untar `packman-*.tar.gz` to a convenient location.
+
+
+***
+
 
 Then you need to source the `setup.sh` file in `packman` directory by adding the following line into your BASH configuration file (e.g. `~/.bashrc`):
 
