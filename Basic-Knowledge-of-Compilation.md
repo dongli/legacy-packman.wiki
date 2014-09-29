@@ -43,3 +43,30 @@ $ ldd libhdf5_fortran.so
 as you can see, `libhdf5.so.8`, `libsz.so.2`, `libz.so.1`, etc. are all the needed ones as expected.
 
 # Create and apply patch
+
+# Build shared libraries in Cygwin
+
+* http://sourceware.org/autobook/autobook/autobook_88.html
+* https://sourceware.org/autobook/autobook/autobook_172.html#SEC172
+
+```
+`-no-undefined'
+Modern architectures allow us to create shared libraries with undefined symbols, provided those symbols are resolved 
+(usually by the executable which loads the library) at runtime. Unfortunately, there are some architectures (notably
+AIX and Windows) which require that all symbols are resolved when the library is linked. If you know that your
+library has no unresolved symbols at link time, then adding this option tells libtool that it will be able to build 
+a shared library, even on architectures which have this requirement.
+```
+
+```
+Historically, the default behaviour of Libtool was as if `-no-undefined' was always passed on the command line, but it proved to be annoying to developers who had to constantly turn it off so that their ELF libraries could be featureful. Now it has to be defined explicitly if you need it.
+There are is a tradeoff:
+
+If you don't specify `-no-undefined', then Libtool will not build shared libraries on platforms which don't allow 
+undefined symbols at link time for such a library.
+It is only safe to specify this flag when you know for certain that all of the libraries symbols are defined at link 
+time, otherwise the `-no-undefined' link will appear to work until it is tried on a platform which requires all 
+symbols to be defined. Libtool will try to link the shared library in this case (because you told it that you have 
+not left any undefined symbols), but the link will fail, because there are undefined symbols in spite of what you 
+told Libtool.
+```
