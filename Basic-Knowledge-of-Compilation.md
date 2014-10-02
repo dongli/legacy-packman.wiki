@@ -70,3 +70,9 @@ symbols to be defined. Libtool will try to link the shared library in this case 
 not left any undefined symbols), but the link will fail, because there are undefined symbols in spite of what you 
 told Libtool.
 ```
+
+# CMake pitfalls
+
+## Boost pitfalls
+
+Set `Boost_NO_BOOST_CMAKE` to `ON` to let `cmake` do the dirty jobs of finding which `boost` libraries to link. If `boost` is installed in a customized location as `packman` does, set `BOOST_ROOT`.
