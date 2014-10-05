@@ -17,4 +17,4 @@
 * Provide `-purge` option to uninstall the unneeded dependency packages;
 
 ## Long term
-* Make the installed packages be able to reallocate;
+* Make the installed packages be able to reallocate; (**I really miss this! Anyone can help?**)
