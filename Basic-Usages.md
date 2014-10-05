@@ -2,6 +2,8 @@
 
 ## Installation
 
+**It is recommended to use GIT way, since all newly features or bugfixs can be accessed immediately. On the other hand, when you use tarball, there will be a latency time before those new things are collected to form a new release.**
+
 ### Use GIT
 
 `packman` is version controlled by `git` and resides in GitHub. It is highly recommended to get `packman` by the following command:
