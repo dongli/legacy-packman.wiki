@@ -9,12 +9,12 @@
 - [x] Support the update without the use of `git`;
 
 ## Short term
-- [] Make packages (e.g. `Netcdf_fortran`) built by different `mpi` coexist;
+- [ ] Make packages (e.g. `Netcdf_fortran`) built by different `mpi` coexist;
 
 ## Mid term
-- [] Support PGI compilers;
-- [] Add `upgrade` subcommand;
-- [] Provide `-purge` option to uninstall the unneeded dependency packages;
+- [ ] Support PGI compilers;
+- [ ] Add `upgrade` subcommand;
+- [ ] Provide `-purge` option to uninstall the unneeded dependency packages;
 
 ## Long term
-- [] Make the installed packages be able to reallocate; (**I really miss this! Anyone can help?**)
+- [ ] Make the installed packages be able to reallocate; (**I really miss this! Anyone can help?**)
