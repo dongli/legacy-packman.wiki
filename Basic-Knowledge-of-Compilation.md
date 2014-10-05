@@ -76,3 +76,7 @@ told Libtool.
 ## Boost pitfalls
 
 Set `Boost_NO_BOOST_CMAKE` to `ON` to let `cmake` do the dirty jobs of finding which `boost` libraries to link. If `boost` is installed in a customized location as `packman` does, set `BOOST_ROOT`.
+
+# Mac dynamic library pitfalls
+
+* http://qin.laya.com/tech_coding_help/dylib_linking.html
