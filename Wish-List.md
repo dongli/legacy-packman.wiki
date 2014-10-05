@@ -6,11 +6,12 @@
 * [**DONE**] Add `remove` subcommand to uninstall packages;
 * [**DONE**] Support MPI building of packages;
 * [**DONE**] Handle conflict packages such as `mpich` and `openmpi`;
+* [**DONE**] Support the update without the use of `git`;
 * Make packages (e.g. `Netcdf_fortran`) built by different `mpi` coexist;
 
 ## Mid term
 * Support PGI compilers;
-* Support the update without the use of `git`;
+* Add `upgrade` subcommand;
 * Provide `-purge` option to uninstall the unneeded dependency packages;
 
 ## Long term
