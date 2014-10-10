@@ -3,4 +3,4 @@
 * [[FTP mirror service|FTP-Mirror-Service]]
 
 # Development
-* [[Work list|Wish-List]]
+* [[Wish list|Wish-List]]
