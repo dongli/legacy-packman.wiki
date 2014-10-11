@@ -15,6 +15,7 @@
 - [ ] Support PGI compilers;
 - [ ] Add `upgrade` subcommand;
 - [ ] Provide `-purge` option to uninstall the unneeded dependency packages;
+- [ ] Provide a subcommand to `rsync` downloaded packages and packman to the servers without using the great FTP mirror service (Many users do not have enough computer operation skill);
 
 ## Long term
 - [ ] Make the installed packages be able to reallocate; (**I really miss this! Anyone can help?**)
