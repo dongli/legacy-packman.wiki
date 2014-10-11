@@ -70,7 +70,7 @@ package_ncl = {
 
 Most of the items above should explain themselves. The `compiler_set_1` is for declaring that `packman` can use the `gcc` compilers that will be installed. `package_netcdf_fortran` will be compiled by using the first compiler set and the newly installed `gcc` compiler set, the parallel option is also turned on by using `mpich`. `package_ncl` section tells `packman` to install a binary version of ncl and the version is `6.2.1`.
 
-Set the proper defaults in `defaults` section so that `packman` can do the job without asking users.
+Set the proper defaults in `defaults` section so that `packman` can do the job without asking you.
 
 
 # Collect Packages
