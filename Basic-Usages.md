@@ -36,6 +36,8 @@ $ packman update
 
 # Configuration File
 
+***Do not just copy the following template, understand it please!!!***
+
 To accommodate the situation that many users use one account in the server, `packman` can not assume a fixed location to install packages and fixed configuration such as what compiler to use. So users must maintain a configuration file for themselves. **If the configuration file is located in `<path of packman>/packman.conifg`, then `<config file>` in the following command invoking can be omitted.** The following is a template:
 
 ```
