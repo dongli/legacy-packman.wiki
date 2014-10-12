@@ -9,6 +9,7 @@
 - [x] Support the update without the use of `git`;
 
 ## Short term
+- [ ] Add system check for basic build tool readiness;
 - [ ] Make packages (e.g. `Netcdf_fortran`) built by different `mpi` coexist;
 
 ## Mid term
