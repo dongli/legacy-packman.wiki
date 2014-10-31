@@ -7,13 +7,14 @@
 - [x] Support MPI building of packages;
 - [x] Handle conflict packages such as `mpich` and `openmpi`;
 - [x] Support the update without the use of `git`;
+- [x] Support PGI compilers;
 
 ## Short term
 - [ ] Add system check for basic build tool readiness;
 - [ ] Make packages (e.g. `Netcdf_fortran`) built by different `mpi` coexist;
+- [ ] Fix the option propagation and recording in a package collection (different child packages have different options), such as `hyrax` and `wrf`;
 
 ## Mid term
-- [ ] Support PGI compilers;
 - [ ] Add `upgrade` subcommand;
 - [ ] Provide `-purge` option to uninstall the unneeded dependency packages;
 - [ ] Provide a subcommand to `rsync` downloaded packages and packman to the servers without using the great FTP mirror service (Many users do not have enough computer operation skill);
