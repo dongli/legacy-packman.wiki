@@ -14,6 +14,7 @@
 - [ ] Make packages (e.g. `Netcdf_fortran`) built by different `mpi` coexist;
 - [ ] Fix the option propagation and recording in a package collection (different child packages have different options), such as `hyrax` and `wrf`;
 - [ ] Automatically set the proper build job number, e.g. `make -j2`;
+- [ ] Support multiple compiler sets with the same vendor, e.g. different versions of Intel compilers;
 
 ## Mid term
 - [ ] Add `upgrade` subcommand;
